@@ -25,7 +25,6 @@ public class MovieController {
         return movieService.getById(id);
     }
 
-    /** GET /api/movies/1/showtimes */
     @GetMapping("/{id}/showtimes")
     public List<ShowtimeResponse> getShowtimes(@PathVariable Long id) {
         return movieService.getShowtimes(id);
